@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /tv
 
-Sitemap: https://jhiptv.com/sitemap.xml
+Sitemap: https://jhtvplayer.com/sitemap.xml
