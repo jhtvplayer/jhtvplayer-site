@@ -29,7 +29,7 @@
   </div>
 </footer>
 <script src="/site.js?v=246"></script>
-<script src="/i18n-privacy.js"></script>
+<script src="/i18n-privacy.js?v=1223"></script>
 <script>
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 window.jhOnLang=function(l){var d=I18N_PRIV[l]||I18N_PRIV.en;document.getElementById("doc").innerHTML="<h1>"+esc(d.h)+"</h1><p class=\"upd\">"+esc(d.upd)+"</p><p class=\"lead\">"+esc(d.lead)+"</p><ol>"+d.items.map(function(i){return"<li><h2>"+esc(i[0])+"</h2><p>"+esc(i[1]).replace("support@jhtvplayer.com","<a href=\"mailto:support@jhtvplayer.com\">support@jhtvplayer.com</a>")+"</p></li>"}).join("")+"</ol>"};
