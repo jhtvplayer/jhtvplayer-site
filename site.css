@@ -75,6 +75,10 @@ a.store:hover{text-decoration:none;transform:translateY(-3px);border-color:var(-
 .store.soon .ic{opacity:.7}
 .tag{display:inline-block;align-self:flex-start;margin-top:auto;font:800 11.5px/1 var(--font);letter-spacing:.1em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:rgba(255,181,71,.12);color:var(--accent);border:1px solid rgba(255,181,71,.35)}
 .note{color:var(--muted);font-size:14px;margin:18px 0 0}
+.after{margin:22px 0 0;padding:20px 22px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line)}
+.after h3{margin:0 0 10px;font-size:18px}
+.after ol{margin:0;padding-inline-start:22px;display:grid;gap:8px;color:var(--muted);font-size:15px;line-height:1.5}
+.after b{color:var(--fg);font-weight:700}
 
 /* funcionalidades */
 .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
